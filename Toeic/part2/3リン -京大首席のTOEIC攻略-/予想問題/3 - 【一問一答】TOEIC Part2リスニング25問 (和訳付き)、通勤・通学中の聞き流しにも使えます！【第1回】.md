@@ -1,7 +1,7 @@
 - [x] 
 -----------------------------**Question**----------------------------------
-1. answer:NG       ,Reviewed:   
-2. answer:ok       ,Reviewed:   
+1. answer:NG       ,Reviewed:   ok
+2. answer:ok       ,Reviewed:   ok
 3. answer:NG       ,Reviewed:    
 4. answer:NG       ,Reviewed:    
 5. answer:OK       ,Reviewed:   
@@ -28,3 +28,4 @@
 
 
 -----------------------------**Word**----------------------------------
+initiative:
