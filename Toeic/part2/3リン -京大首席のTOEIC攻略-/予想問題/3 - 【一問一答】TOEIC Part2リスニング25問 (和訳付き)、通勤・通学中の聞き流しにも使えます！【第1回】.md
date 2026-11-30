@@ -16,7 +16,7 @@
 14. answer:OK      ,Reviewed:　 ok
 15. answer:OK      ,Reviewed:  ok
 16. answer:NG      ,Reviewed:  ok 
-17. answer:OK      ,Reviewed:  
+17. answer:OK      ,Reviewed:   08:36
 18. answer:OK      ,Reviewed:　
 19. answer:OK      ,Reviewed:　
 20. answer:NG      ,Reviewed:　
