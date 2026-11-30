@@ -1,5 +1,5 @@
 # Ultimate Vocabulary Index
-wl310
+wl320
 ## A
 - [ ] abandon
 - [ ] abandoned
