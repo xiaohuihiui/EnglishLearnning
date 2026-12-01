@@ -16,15 +16,16 @@
 14. answer:OK      ,Reviewed:　 ok
 15. answer:OK      ,Reviewed:  ok
 16. answer:NG      ,Reviewed:  ok 
-17. answer:OK      ,Reviewed:   08:36
-18. answer:OK      ,Reviewed:　
-19. answer:OK      ,Reviewed:　
-20. answer:NG      ,Reviewed:　
-21. answer:NG      ,Reviewed:　
-22. answer:OK      ,Reviewed:  
-23. answer:OK      ,Reviewed:  
-24. answer:OK      ,Reviewed:  
-25. answer:OK      ,Reviewed:  
+17. answer:OK      ,Reviewed:   ok
+18. answer:OK      ,Reviewed:　 ok
+18. answer:OK      ,Reviewed:　 ok
+19. answer:OK      ,Reviewed:　 ok
+20. answer:NG      ,Reviewed:　ok
+21. answer:NG      ,Reviewed:　 ok
+22. answer:OK      ,Reviewed:  ok
+23. answer:OK      ,Reviewed:   ok
+24. answer:OK      ,Reviewed:   ok
+25. answer:OK      ,Reviewed:   ok
 
 
 -----------------------------**Word**----------------------------------
