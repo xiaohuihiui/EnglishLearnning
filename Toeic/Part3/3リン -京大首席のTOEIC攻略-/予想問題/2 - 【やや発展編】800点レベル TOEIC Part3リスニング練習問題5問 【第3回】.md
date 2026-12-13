@@ -1,8 +1,8 @@
 - [x] 
 -----------------------------**Question**----------------------------------
-1. answer:ng       ,Reviewed:   
-2. answer:ok       ,Reviewed:   
-3. answer:ok       ,Reviewed:    
+1. answer:ng       ,Reviewed:ok   
+2. answer:ok       ,Reviewed:ok   
+3. answer:ok       ,Reviewed:ok    
 
 1. answer: ok       ,Reviewed:   
 2. answer: ok       ,Reviewed:   
@@ -26,4 +26,4 @@
 
 
 -----------------------------**Word**----------------------------------
-initiative:
+cluttered：散らかった
