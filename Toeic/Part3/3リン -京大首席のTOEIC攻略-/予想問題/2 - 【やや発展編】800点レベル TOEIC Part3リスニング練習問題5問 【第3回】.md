@@ -4,7 +4,7 @@
 2. answer:ok       ,Reviewed:ok   
 3. answer:ok       ,Reviewed:ok    
 
-1. answer: ok       ,Reviewed:   
+1. answer: ok       ,Reviewed:     01'55
 2. answer: ok       ,Reviewed:   
 3. answer: ng       ,Reviewed:   
 
