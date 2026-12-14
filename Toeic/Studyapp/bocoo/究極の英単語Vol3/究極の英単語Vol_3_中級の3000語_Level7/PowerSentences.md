@@ -186,7 +186,7 @@
 
 - [ ] intake [íntèik] [名]: 摂取、(空気などの)取り入れ、吸い込み、(空気などの)取り入れ口
 
-- [ ] lengthen [léŋθən] [他 / 自]: 【他】…を長くする、…を伸ばす 【自】長くなる (型: SV, SVO)
+- [x] lengthen [léŋθən] [他 / 自]: 【他】…を長くする、…を伸ばす 【自】長くなる (型: SV, SVO)
 
 - [ ] rehabilitation [riːhəbìlətéɪʃən] [名]: リハビリテーション、社会復帰、再建 (複: 不可算)
 
@@ -208,11 +208,11 @@
 
 - [ ] recollection [rèkəlékʃən] [名]: 思い出、記憶、回想、思い出すこと
 
-- [ ] debut [deibjúː] [名 / 自 / 他]: 【名】デビュー、初舞台 【自】(社交界などに)デビューする、初舞台を踏む 【他】(製品など)を初公開する
+- [x] debut [deibjúː] [名 / 自 / 他]: 【名】デビュー、初舞台 【自】(社交界などに)デビューする、初舞台を踏む 【他】(製品など)を初公開する
 
-- [ ] temporarily [tèmpərérəli] [副]: 一時的に、仮に
+- [x] temporarily [tèmpərérəli] [副]: 一時的に、仮に
 
-- [ ] lighten [láitn] [他 / 自]: 【他】…を明るくする 【自】明るくなる (型: SV, SVO)
+- [x] lighten [láitn] [他 / 自]: 【他】…を明るくする 【自】明るくなる (型: SV, SVO)
 
 
 - [ ] PS1045
@@ -232,7 +232,7 @@
 
 - [ ] preface [préfis] [名 / 他]: 【名】序文、きっかけ、発端 【他】…に序文を付ける
 
-- [ ] appendix [əpéndiks] [名]: (本などの)付録、補遺、(医学で)突起、虫垂 (複: appendixes, appendices)
+- [x] appendix [əpéndiks] [名]: (本などの)付録、補遺、(医学で)突起、虫垂 (複: appendixes, appendices)
 
 
 - [ ] PS1047
@@ -259,7 +259,7 @@
 
 - [ ] Sentence: All the goldfish in the aquarium are dead, and they have begun to rot in the water.(日译: 水槽の中の金魚は皆死んでおり、水中で腐り始めている。)
 
-- [ ] goldfish [ɡóuldfìʃ] [名]: 金魚
+- [x] goldfish [ɡóuldfìʃ] [名]: 金魚
 
 - [ ] rot [rɑ́t] [自 / 他 / 名]: 【自】腐る、腐敗する、朽ちる、(道徳的に)堕落する 【他】…を腐らせる、…を腐敗させる (型: SV, SVO) 【名】腐敗、堕落
 
@@ -268,11 +268,11 @@
 
 - [ ] Sentence: The distributor simplified the merchandise management system.(日译: その流通業者は商品の管理システムを単純にした。)
 
-- [ ] distributor [distríbjutər] [名]: 流通業者、販売者、分配器、配電器
+- [x] distributor [distríbjutər] [名]: 流通業者、販売者、分配器、配電器
 
-- [ ] simplify [símpləfài] [他]: …を単純にする、…を簡単[平易]にする、…を簡素化する (型: SVO)
+- [x] simplify [símpləfài] [他]: …を単純にする、…を簡単[平易]にする、…を簡素化する (型: SVO)
 
-- [ ] merchandise [mɑ́ːrtʃəndàiz] [名 / 他]: 【名】(集合的に)商品 (複: 不可算) 【他】…を売買[取引]する、…の販売を促進する
+- [x] merchandise [mɑ́ːrtʃəndàiz] [名 / 他]: 【名】(集合的に)商品 (複: 不可算) 【他】…を売買[取引]する、…の販売を促進する
 
 
 - [ ] PS1051
@@ -281,7 +281,7 @@
 
 - [ ] metropolis [mitrɑ́pəlis] [名]: 大都市、主要都市、(産業・文化の)中心地
 
-- [ ] situate [sítʃuèit] [他]: …を位置づける、…を置く、…を据える (型: SVO)
+- [x] situate [sítʃuèit] [他]: …を位置づける、…を置く、…を据える (型: SVO)
 
 
 • - [ ] PS1052 (Page 026 - 📷 缺失页：未上传 0026.png)
@@ -318,7 +318,7 @@
 
 - [ ] Sentence: The frost on the playground began to thaw by noon.(日译: 運動場の霜は正午までには溶け始めた。)
 
-- [ ] frost [frɔ́ːst] [名 / 他 / 自]: 【名】霜、霜が降りること、厳寒 【他】…を霜で覆う 【自】霜が降りる
+- [x] frost [frɔ́ːst] [名 / 他 / 自]: 【名】霜、霜が降りること、厳寒 【他】…を霜で覆う 【自】霜が降りる
 
 - [ ] thaw [θɔ́ː] [自 / 他 / 名]: 【自】(雪・氷などが)溶ける、(冷凍食品が)解凍される、(体のこわばりなどが)暖まってほぐれる、(人が)打ち解ける 【他】(雪・氷などを)溶かす、(冷凍食品を)解凍する (型: SV, SVO) 【名】解けること、打ち解けること
 
