@@ -15,7 +15,7 @@
 
 - [ ] Sentence: A rumor is circulating that a corpse is buried in the marsh.(日译: その沼地に死体が埋まっているといううわさが広まっている。)
 
-- [ ] circulate [sə́ːrkjulèit] [自 / 他]: 【自】(うわさなどが)広まる、(液体などが)循環する、(通貨などが)流通する 【他】(液体などを)循環させる、(通貨などを)流通させる (型: SV, SVO)
+- [x] circulate [sə́ːrkjulèit] [自 / 他]: 【自】(うわさなどが)広まる、(液体などが)循環する、(通貨などが)流通する 【他】(液体などを)循環させる、(通貨などを)流通させる (型: SV, SVO)
 
 - [ ] corpse [kɔ́ːrps] [名]: 死体
 
@@ -26,11 +26,11 @@
 
 - [ ] Sentence: The fingerprints left at the scene coincided with those of the plumber arrested by the police.(日译: 現場に残っていた指紋は、警察に逮捕された配管工の指紋と一致した。)
 
-- [ ] fingerprint [fíŋɡərprìnt] [名 / 他]: 【名】(通常fingerprintsで)指紋 【他】…の指紋を採取する
+- [x] fingerprint [fíŋɡərprìnt] [名 / 他]: 【名】(通常fingerprintsで)指紋 【他】…の指紋を採取する
 
 - [ ] coincide [kòʊinsáid] [自]: 一致する、ぴったり合う、同時に起こる、同一の空間を占める (型: SV)
 
-- [ ] plumber [plʌ́mər] [名]: 配管工
+- [x] plumber [plʌ́mər] [名]: 配管工
 
 
 - [ ] PS1027
@@ -50,7 +50,7 @@
 
 - [ ] contradict [kɑ̀ntrədíkt] [他 / 自]: 【他】…と矛盾する、…と食い違う、…がきっぱりと否定する、…に反論する 【自】否定する、反論する (型: SV, SVO)
 
-- [ ] hypothesis [haipɑ́θəsis] [名]: 仮説、前提、仮定 (複: hypotheses)
+- [x] hypothesis [haipɑ́θəsis] [名]: 仮説、前提、仮定 (複: hypotheses)
 
 
 - [ ] PS1029
@@ -66,20 +66,20 @@
 
 - [ ] Sentence: That optimism doomed the company to bankruptcy.(日译: その楽観主義が災いして、会社は倒産へと追い込まれた。)
 
-- [ ] optimism [ɑ́ptəmìzm] [名]: 楽観主義、楽天主義 (複: 不可算)
+- [x] optimism [ɑ́ptəmìzm] [名]: 楽観主義、楽天主義 (複: 不可算)
 
 - [ ] doom [dúːm] [他 / 名]: 【他】(悪い方向へ)…を運命づける、(失敗・滅亡・破滅などを)決定づける (型: SVO) 【名】運命、宿命、悲運、破滅、(キリスト教で)最後の審判
 
-- [ ] bankruptcy [bǽŋkrəptsi] [名]: 破産、倒産、(名声・名誉の)失墜
+- [x] bankruptcy [bǽŋkrəptsi] [名]: 破産、倒産、(名声・名誉の)失墜
 
 
 - [ ] PS1031
 
 - [ ] Sentence: He enriched his expertise in English translation through some intensive programs.(日译: 彼は集中的なプログラムによって英語翻訳の技術を向上させた。)
 
-- [ ] enrich [inrítʃ] [他]: …を質的に向上させる、…を豊かにする、…の栄養価を高める、(ウランなどを)濃縮する (型: SVO)
+- [x] enrich [inrítʃ] [他]: …を質的に向上させる、…を豊かにする、…の栄養価を高める、(ウランなどを)濃縮する (型: SVO)
 
-- [ ] expertise [èkspərtíːz] [名]: 専門的技術[知識] (複: 不可算)
+- [x] expertise [èkspərtíːz] [名]: 専門的技術[知識] (複: 不可算)
 
 
 - [ ] PS1032
@@ -95,7 +95,7 @@
 
 - [ ] Sentence: The piano soloist was the most expressive among all the players and also excelled in technique.(日译: そのピアノ独奏者がすべての演奏者の中で最も表情豊かで、しかも技術面でも勝っていた。)
 
-- [ ] soloist [sóʊloʊist] [名]: 独奏[独唱]者、ソリスト
+- [x] soloist [sóʊloʊist] [名]: 独奏[独唱]者、ソリスト
 
 - [ ] expressive [iksprésiv] [形]: 表情豊かな、表現(上)の
 
@@ -121,7 +121,7 @@
 
 - [ ] madly [mǽdli] [副]: 狂ったように、激しく、気が狂ったように
 
-- [ ] thunderstorm [θʌ́ndərstɔ̀ːrm] [名]: 激しい雷雨
+- [x] thunderstorm [θʌ́ndərstɔ̀ːrm] [名]: 激しい雷雨
 
 
 - [ ] PS1036
@@ -155,9 +155,9 @@
 
 - [ ] Sentence: They illuminate the whole street with thousands of lights in wintertime.(日译: 冬の間はその通り全体がたくさんのライトで照らされる。)
 
-- [ ] illuminate [ilúːmənèit] [他]: …を照らす、(物・場所)を明るくする、(問題など)を明らかにする (型: SVO)
+- [x] illuminate [ilúːmənèit] [他]: …を照らす、(物・場所)を明るくする、(問題など)を明らかにする (型: SVO)
 
-- [ ] wintertime [wíntərtàim] [名]: (しばしば upper-case/the wintertime で)冬、冬期 (複: 不可算)
+- [x] wintertime [wíntərtàim] [名]: (しばしば upper-case/the wintertime で)冬、冬期 (複: 不可算)
 
 
 - [ ] PS1040
