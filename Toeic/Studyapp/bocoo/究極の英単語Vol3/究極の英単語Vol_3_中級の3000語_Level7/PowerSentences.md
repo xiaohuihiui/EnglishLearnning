@@ -327,9 +327,9 @@
 
 - [ ] Sentence: The fog on the sea thickened until we could see only the light of a nearby lighthouse.(日译: 海上の霧が濃くなり、近くの灯台の明かりしか見えなくなった。)
 
-- [ ] thicken [θíkən] [自 / 他]: 【自】(液体などが)濃くなる、密集する、厚くなる 【他】(液体などを)濃くする、…にとろみをつける、…を密集させる、…を厚くする (型: SV, SVO)
+- [x] thicken [θíkən] [自 / 他]: 【自】(液体などが)濃くなる、密集する、厚くなる 【他】(液体などを)濃くする、…にとろみをつける、…を密集させる、…を厚くする (型: SV, SVO)
 
-- [ ] lighthouse [láithàus] [名]: 灯台
+- [x] lighthouse [láithàus] [名]: 灯台
 
 
 - [ ] PS1058
@@ -360,7 +360,7 @@
 
 - [ ] Sentence: An anonymous letter alleges that the commissioner was involved in a conspiracy.(日译: 匿名の手紙が、理事が陰謀に関与していたと断言している。)
 
-- [ ] anonymous [ənɑ́nəməs] [形]: 匿名の、個性のない
+- [x] anonymous [ənɑ́nəməs] [形]: 匿名の、個性のない
 
 - [ ] allege [əlédʒ] [他]: …を断言する、…を主張する (型: SVO)
 
@@ -386,11 +386,11 @@
 
 - [ ] Sentence: Pedestrians crossing this pathway should beware of the many cars.(日译: この小道を横切る歩行者はたくさんの車に注意すべきだ。)
 
-- [ ] pedestrian [pədéstriən] [名 / 形]: 【名】歩行者、徒歩旅行者 【形】徒歩の、歩行の(限定用法)
+- [x] pedestrian [pədéstriən] [名 / 形]: 【名】歩行者、徒歩旅行者 【形】徒歩の、歩行の(限定用法)
 
-- [ ] pathway [pǽθwèi] [名]: 小道、進路
+- [x] pathway [pǽθwèi] [名]: 小道、進路
 
-- [ ] beware [biwɛ́ər] [自 / 他]: 【自】注意する、用心する 【他】…に注意する、…に用心する (型: SV, SVO)
+- [x] beware [biwɛ́ər] [自 / 他]: 【自】注意する、用心する 【他】…に注意する、…に用心する (型: SV, SVO)
 
 
 - [ ] PS1063
@@ -412,7 +412,7 @@
 
 - [ ] commend [kəménd] [他]: …を褒める、…を推薦する (型: SVO)
 
-- [ ] superb [supə́ːrb] [形]: 素晴らしい、極上の、豪華な
+- [x] superb [supə́ːrb] [形]: 素晴らしい、極上の、豪華な
 
 - [ ] thesis [θíːsis] [名]: 学位論文、命題 (複: theses)
 
@@ -421,11 +421,11 @@
 
 - [ ] Sentence: The official's predecessor conceded that the statistical data was a falsehood.(日译: その職員の前任者は統計データがうそであったことを認めた。)
 
-- [ ] predecessor [prédəsèsər] [名]: 前任者、先輩、前にあったもの
+- [x] predecessor [prédəsèsər] [名]: 前任者、先輩、前にあったもの
 
 - [ ] concede [kənsíːd] [他 / 自]: 【他】…を認める、…を容認する、(権利など)を与える、…を譲渡する 【自】譲歩する、負けを認める (型: SV, SVO, SVOO)
 
-- [ ] statistical [stətístikəl] [形]: 統計の、統計に基づく(限定用法が多い)
+- [x] statistical [stətístikəl] [形]: 統計の、統計に基づく(限定用法が多い)
 
 - [ ] falsehood [fɔ́ːlshùd] [名]: うそ、偽り、欺まん
 
