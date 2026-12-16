@@ -449,7 +449,7 @@
 
 - [ ] weary [wíəri] [形]: うんざりしている、飽き飽きしている、(物事が)疲れさせる、退屈な、疲れ切った、へとへとの
 
-- [ ] dissatisfied [dissǽtisfàid] [形]: 満足していない、不満な
+- [x] dissatisfied [dissǽtisfàid] [形]: 満足していない、不満な
 
 
 - [ ] PS1068
@@ -478,16 +478,16 @@
 
 - [ ] grumble [ɡrʌ́mbl] [自 / 他 / 名]: 【自】ブツブツ言う、不平を言う 【他】…を文句たらたら言う (型: SV, SVO) 【名】不平、不満
 
-- [ ] annoyance [ənɔ́iəns] [名]: いら立ちしさ、迷惑、困惑、困り事
+- [x] annoyance [ənɔ́iəns] [名]: いら立ちしさ、迷惑、困惑、困り事
 
-- [ ] utensil [juːténsəl] [名]: (通常utensilsで)用具、器具
+- [x] utensil [juːténsəl] [名]: (通常utensilsで)用具、器具
 
 
 - [ ] PS1071
 
 - [ ] Sentence: Eliot's persuasive powers induced me to restore my duties as trustee.(日译: エリオットの説得力のおかげで、私は理事の職務をもう一度やる気になった。)
 
-- [ ] persuasive [pərswéisiv] [形 / 名]: 【形】説得力のある、説得できる 【名】誘因
+- [x] persuasive [pərswéisiv] [形 / 名]: 【形】説得力のある、説得できる 【名】誘因
 
 - [ ] induce [indjúːs] [他]: …を引き起こす、…を誘発する (型: SVO)
 
@@ -500,9 +500,9 @@
 
 - [ ] manifest [mǽnəfèst] [他 / 形]: 【他】(感情など)を表す、…を明らかにする、…の証拠となる (型: SVO) 【形】明白な、明らかな
 
-- [ ] dissatisfaction [dissæ̀tisfǽkʃən] [名]: 不満、不平、不満の種
+- [x] dissatisfaction [dissæ̀tisfǽkʃən] [名]: 不満、不平、不満の種
 
-- [ ] unskilled [ʌnskíld] [形]: (人が)未熟な、未熟練の、(仕事が)熟練を必要としない、(技術が)下手な
+- [x] unskilled [ʌnskíld] [形]: (人が)未熟な、未熟練の、(仕事が)熟練を必要としない、(技術が)下手な
 
 
 - [ ] PS1073
