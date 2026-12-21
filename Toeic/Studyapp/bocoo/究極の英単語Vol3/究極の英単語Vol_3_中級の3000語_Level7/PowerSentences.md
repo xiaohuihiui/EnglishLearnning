@@ -967,16 +967,16 @@
 
 - [ ] tumble [tʌ́mbl] [自 / 名]: 【自】倒れる、転ぶ、(株価などが)暴落[急落]する、(建物・体制などが)崩壊する (型: SV) 【名】転ぶこと、転倒、宙返り、(株価などの)暴落、急落
 
-- [ ] exhausting [iɡzɔ́ːstiŋ] [形]: 心身を疲れさせる、消耗的な
+- [x] exhausting [iɡzɔ́ːstiŋ] [形]: 心身を疲れさせる、消耗的な
 
 
 - [ ] PS1118
 
 - [ ] Sentence: The sleeper car was vibrating so badly that he couldn't sleep well.(日译: 寝台車はひどく揺れたので彼はよく眠れなかった。)
 
-- [ ] sleeper [slíːpər] [名]: 寝台車、眠る人、(線路の)枕木
+- [x] sleeper [slíːpər] [名]: 寝台車、眠る人、(線路の)枕木
 
-- [ ] vibrate [váibreit] [自 / 他]: 【自】揺れる、振動する、震える、(声・音が)反響する 【他】…を振動させる、…を揺り動かす (型: SV, SVO)
+- [x] vibrate [váibreit] [自 / 他]: 【自】揺れる、振動する、震える、(声・音が)反響する 【他】…を振動させる、…を揺り動かす (型: SV, SVO)
 
 - [ ] PS1119
 
@@ -990,13 +990,13 @@
 - [ ] Sentence: She zipped up her day pack after removing the takeout sandwiches from it.(日译: 彼女はデイパックから持ち帰り用のサンドイッチを取り出して、そのチャックを閉じたた。)
 
 - [ ] zip [zíp] [他 / 自]: 【他】...のチャックを閉める［開ける］ 【自】ビュッと音を立てる、勢いよく進む (型: SV, SVO, SVOC)
-- [ ] takeout [téikàut] [形 / 名]: 【形】持ち帰り用の、テイクアウトの 【名】持ち帰り用の料理（店）
+- [x] takeout [téikàut] [形 / 名]: 【形】持ち帰り用の、テイクアウトの 【名】持ち帰り用の料理（店）
 
 - [ ] PS1121
 
 - [ ] Sentence: The institute administers a geology forum, and the theme this year is “glaciers.”(日译: 協会は地質学フォーラムを運営しており、今年のテーマは「氷河」だ。)
 
-- [ ] administer [ədmínistər] [他]: ...を管理［運営］する、...を治める、（措置・試験など）を実施する、（薬）を投与する (型: SVO)
+- [x] administer [ədmínistər] [他]: ...を管理［運営］する、...を治める、（措置・試験など）を実施する、（薬）を投与する (型: SVO)
 - [ ] geology [dʒiɑ́lədʒi] [名]: 地質学、（ある地域の）地質学的特徴
 - [ ] glacier [ɡléiʃər] [名]: 氷河
 
@@ -1022,7 +1022,7 @@
 
 - [ ] bestow [bistóu] [他]: （賞・名誉ある地位など）を授ける、...を与える (型: SVO)
 - [ ] wreath [ríːθ] [名]: 花冠、花輪、リース
-- [ ] victor [víktər] [名]: 勝利者、戦勝者、優勝者
+- [x] victor [víktər] [名]: 勝利者、戦勝者、優勝者
 
 - [ ] PS1125
 
