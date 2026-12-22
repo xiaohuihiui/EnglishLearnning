@@ -1150,7 +1150,7 @@
 - [ ] Sentence: It's not easy to enforce every law evenly and with precision.(日译: すべての法律を平等に、かつ正確に施行することは簡単ではない。)
 
 - [ ] enforce [infɔ́ːrs] [他]: ...を施行［実施］する、...を強制する、...を強く主張する、（議論など）を強化する (型: SVO)
-- [ ] evenly [íːvənli] [副]: 平等に、均等に、むらなく
+- [x] evenly [íːvənli] [副]: 平等に、均等に、むらなく
 - [ ] precision [prisíʒən] [名]: （時に a precision で）正確さ、的確、明確、精度
 
 - [ ] PS1142
@@ -1158,21 +1158,21 @@
 - [ ] Sentence: Several bodyguards escorted the jeweler.(日译: 数人のボディーガードがその宝石商を護衛した。)
 
 - [ ] escort [iskɔ́ːrt] [他 / 名]: 【他】...を護衛する、（女性）をエスコートする 【名】護衛者［団］、護衛、付き添い、（パーティーなどへ女性を）エスコートする男性 (型: SVO)
-- [ ] jeweler [dʒúːələr] [名]: 宝石商、宝石職人
+- [x] jeweler [dʒúːələr] [名]: 宝石商、宝石職人
 
 - [ ] PS1143
 
 - [ ] Sentence: A leading politician exerted decisive influence in the abolition of the law.(日译: その法律の廃止においては、ある大物政治家が決定的な影響力を発揮した。)
 
 - [ ] exert [iɡzə́ːrt] [他]: （力など）を発揮する、...を使う、...を行使する、（exert oneself で）懸命に努力する (型: SVO)
-- [ ] decisive [disáisiv] [形]: 決定的な、断固とした、果断な、明白な
+- [x] decisive [disáisiv] [形]: 決定的な、断固とした、果断な、明白な
 - [ ] abolition [æ̀bəlíʃən] [名]: （法律・制度などの）廃止、撤廃、（米国の）奴隷制度廃止
 
 - [ ] PS1144
 
 - [ ] Sentence: He expended great efforts to cut bureaucracy in the municipal government.(日译: 市政における官僚主義をなくすために、彼は多大なる努力を払った。)
 
-- [ ] expend [ikspénd] [他]: （金・時間・労力を）費やす、...を使い果たす (型: SVO)
+- [x] expend [ikspénd] [他]: （金・時間・労力を）費やす、...を使い果たす (型: SVO)
 - [ ] bureaucracy [bjuərɔ́krəsi] [名]: 官僚主義、（集合的に）官僚
 - [ ] municipal [mjuːnísəpəl] [形]: 市［町］の、地方自治体の、市政の、市営［町営］の（限定用法が多い）
 
@@ -1188,7 +1188,7 @@
 
 - [ ] Sentence: If you quit a longtime habit of smoking, you may halve the hazard of early mortality.(日译: 長年にわたる喫煙の習慣をやめれば、早死にする危険性を半分にできるかもしれない。)
 
-- [ ] longtime [lɔ́ːŋtàim] [形]: 長年の、昔からの（限定用法）
+- [x] longtime [lɔ́ːŋtàim] [形]: 長年の、昔からの（限定用法）
 - [ ] halve [hǽv] [他 / 自]: 【他】...を半分にする、...を半分に減らす 【自】半分になる、半減する (型: SV, SVO)
 - [ ] hazard [hǽzərd] [名 / 他]: 【名】危険、危険を引き起こす原因、偶然 【他】...を思い切って言う、...を危険にさらす
 - [ ] mortality [mɔːrtǽləti] [名]: 死亡、死すべき運命、死を免れないこと、死亡率（mortality rate）
