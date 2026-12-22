@@ -1028,9 +1028,9 @@
 
 - [ ] Sentence: She browsed websites for information about the mutation of the influenza virus.(日译: 彼女はインフルエンザの突然変異の情報を探すためにウェブサイトを見て回った。)
 
-- [ ] browse [bráuz] [他 / 自]: 【他】...に（ざっと）目を通す、...を拾い読みする、（ウェブサイトなど）を閲覧する 【自】目を通す、拾い読みする、（インターネットで）閲覧する (型: SV, SVO)
+- [x] browse [bráuz] [他 / 自]: 【他】...に（ざっと）目を通す、...を拾い読みする、（ウェブサイトなど）を閲覧する 【自】目を通す、拾い読みする、（インターネットで）閲覧する (型: SV, SVO)
 - [ ] mutation [mjuːtéiʃən] [名]: 突然変異（種）、変化、盛衰
-- [ ] influenza [ìnfluénzə] [名]: インフルエンザ、流感
+- [x] influenza [ìnfluénzə] [名]: インフルエンザ、流感
 
 • - [ ] PS1126 (Page 067 - 📷 缺失页：未上传 0067.png)
   ○ - [ ] Sentence: (等待手动补充：例句及日译)
@@ -1045,7 +1045,7 @@
 - [ ] Sentence: She cherishes the luxurious shawl which she bought as a souvenir of a trip to Paris.(日译: 彼女は、パリ旅行の記念に買った上等で高価なショールを大切にしている。)
 
 - [ ] cherish [tʃériʃ] [他]: ...を大切にする、...を可愛がる、（思い出など）を心に抱き続ける (型: SVO)
-- [ ] luxurious [lʌɡʒúəriəs] [形]: 上等で高価な、ぜいたくな
+- [x] luxurious [lʌɡʒúəriəs] [形]: 上等で高価な、ぜいたくな
 - [ ] shawl [ʃɔ́ːl] [名]: ショール、肩掛け
 
 - [ ] PS1129
@@ -1060,8 +1060,8 @@
 
 - [ ] Sentence: Jason is an inexperienced trainee, but he compensates for it with his inherent diligence.(日译: ジェーソンは未熟な見習いだが、彼はそれを生来の勤勉さで補っている。)
 
-- [ ] inexperienced [ìnikspíəriənst] [形]: 未熟な、経験不足の、不慣れの
-- [ ] trainee [treiníː] [名]: 見習い、訓練生、研修［実習］生
+- [x] inexperienced [ìnikspíəriənst] [形]: 未熟な、経験不足の、不慣れの
+- [x] trainee [treiníː] [名]: 見習い、訓練生、研修［実習］生
 - [ ] compensate [kɑ́mpənsèit] [自 / 他]: 【自】埋め合わせる、補う、補償［賠償］する 【他】...を補う、...を埋め合わせる、...を相殺する、（損害など）を補償［賠償］する (型: SV, SVO)
 - [ ] inherent [inhíərənt] [形]: 生まれつきの、本来備わっている、固有の（限定用法が多い）
 - [ ] diligence [dílədʒəns] [名]: 勤勉、絶え間のない努力
@@ -1088,21 +1088,21 @@
 
 - [ ] detach [ditǽtʃ] [他 / 自]: 【他】...を分離する、...を派遣する 【自】分離する (型: SV, SVO)
 - [ ] capsule [kǽpsəl] [名 / 形]: 【名】カプセル 【形】小型の、簡略な（限定用法）
-- [ ] cone [kóun] [名]: 円すい（形）、円すい状の物、アイスクリームコーン、円すい標識
+- [x] cone [kóun] [名]: 円すい（形）、円すい状の物、アイスクリームコーン、円すい標識
 
 - [ ] PS1134
 
 - [ ] Sentence: The attack disabled the hub, immensely affecting communication.(日译: その攻撃はハブを無効にし、通信に大きな影響を与えた。)
 
-- [ ] disable [diséibl] [他]: ...を無力にする、（人）を身体障害者にする (型: SVO)
-- [ ] hub [hʌ́b] [名]: 中心（地）、中枢、ハブ
+- [x] disable [diséibl] [他]: ...を無力にする、（人）を身体障害者にする (型: SVO)
+- [x] hub [hʌ́b] [名]: 中心（地）、中枢、ハブ
 - [ ] immensely [iménsli] [副]: 非常に、広大に
 
 - [ ] PS1135
 
 - [ ] Sentence: She discarded her old pottery and rugs at the end of the year.(日译: 彼女は年末に古い陶器や敷物を処分した。)
 
-- [ ] discard [diskɑ́ːrd] [他 / 自 / 名]: 【他】（不要なものを）捨てる、...を放棄する、（トランプで）（不要なカード）を捨てる 【自】不要なカードを捨てる (型: SV, SVO)
+- [x] discard [diskɑ́ːrd] [他 / 自 / 名]: 【他】（不要なものを）捨てる、...を放棄する、（トランプで）（不要なカード）を捨てる 【自】不要なカードを捨てる (型: SV, SVO)
 - [ ] pottery [pɑ́təri] [名]: 陶器、陶磁器類、陶芸、製陶
 - [ ] rug [rʌ́ɡ] [名]: （床の一部を覆う）敷物、じゅうたん、（英）ひざ掛け用毛布
 
