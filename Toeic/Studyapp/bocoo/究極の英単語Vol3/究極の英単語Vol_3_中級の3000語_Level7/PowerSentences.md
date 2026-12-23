@@ -1228,13 +1228,13 @@
 - [ ] Sentence: The aged monk had difficulty reading small letters, so he magnified them with a hand glass.(日译: 年老いた修道士は小さな文字を読むのに苦労し、拡大鏡を使ってそれらを拡大した。)
 
 - [ ] monk [mʌ́ŋk] [名]: 修道士、修士
-- [ ] magnify [mǽɡnəfài] [他]: ...を拡大する、...を大きく見せる、（事態など）を深刻化させる (型: SVO)
+- [x] magnify [mǽɡnəfài] [他]: ...を拡大する、...を大きく見せる、（事態など）を深刻化させる (型: SVO)
 
 - [ ] PS1152
 
 - [ ] Sentence: As the ship navigated over the equator, some of the passengers were getting a tan on the deck.(日译: 船が赤道付近を航行する間、旅行客たちの中にはデッキで肌を焼く人もいた。)
 
-- [ ] navigate [nǽvəɡèit] [自 / 他]: 【自】航海［航行、飛行］する、操縦する、（ウェブサイトを）見て回る、ネットサーフィンする 【他】...を航海［航行、飛行］する、...を操縦する、（目的のウェブサイト）を見て回る (型: SV, SVO)
+- [x] navigate [nǽvəɡèit] [自 / 他]: 【自】航海［航行、飛行］する、操縦する、（ウェブサイトを）見て回る、ネットサーフィンする 【他】...を航海［航行、飛行］する、...を操縦する、（目的のウェブサイト）を見て回る (型: SV, SVO)
 - [ ] equator [ikwéitər] [名]: （the equator または the Equator で）赤道、赤道地域
 - [ ] tan [tǽn] [名 / 他 / 形]: 【名】日焼け、日焼けした肌の色、小麦色、黄褐色 【他】（肌）を日に焼く 【形】日焼けした、黄褐色の
 
