@@ -1264,23 +1264,23 @@
 - [ ] Sentence: The collision overturned both of the freight ships.(日译: その衝突で貨物船は両方とも転覆した。)
 
 - [ ] collision [kəlíʒən] [名]: 衝突、（意見などの）不一致、食い違い
-- [ ] overturn [òuvərtə́ːrn] [他 / 自 / 名]: 【他】...を転覆させる、...をひっくり返す、（決定など）を覆す、（体制・政府など）を打倒する 【自】転覆する、横転する、ひっくり返る 【名】転覆、横転、征服 (型: SV, SVO)
+- [x] overturn [òuvərtə́ːrn] [他 / 自 / 名]: 【他】...を転覆させる、...をひっくり返す、（決定など）を覆す、（体制・政府など）を打倒する 【自】転覆する、横転する、ひっくり返る 【名】転覆、横転、征服 (型: SV, SVO)
 - [ ] freight [fréit] [名 / 他]: 【名】（輸送）貨物、貨物輸送 【他】...を積む
 
 - [ ] PS1157
 
 - [ ] Sentence: The delegates are going to partake in the ceremonial meeting tonight.(日译: 代表者たちは今夜の式典に出席することになっている。)
 
-- [ ] delegate [déliɡət] [名 / 他]: 【名】代表者、代議員 【他】...を委任する、...を代表として派遣する
+- [x] delegate [déliɡət] [名 / 他]: 【名】代表者、代議員 【他】...を委任する、...を代表として派遣する
 - [ ] partake [pɑːrtéik] [自]: 参加する、（出された食べ物を）食べる、（性質などを）幾分帯びる (型: SV)
-- [ ] ceremonial [sèrəmóuniəl] [形 / 名]: 【形】儀式の、儀礼上の 【名】式典、儀礼
+- [x] ceremonial [sèrəmóuniəl] [形 / 名]: 【形】儀式の、儀礼上の 【名】式典、儀礼
 
 - [ ] PS1158
 
 - [ ] Sentence: The surgeon applied a bandage to the wound on my leg and prescribed some drugs.(日译: 外科医は私のけがに包帯を巻き、薬を処方してくれた。)
 
 - [ ] bandage [bǽndidʒ] [名 / 他]: 【名】包帯 【他】...に包帯をする
-- [ ] prescribe [priskráib] [他 / 自]: 【他】（薬・治療）を処方する、（法律などが）...を定める、...を命じる 【自】処方する、処方書を書く、規定する (型: SV, SVO, SVOO)
+- [x] prescribe [priskráib] [他 / 自]: 【他】（薬・治療）を処方する、（法律などが）...を定める、...を命じる 【自】処方する、処方書を書く、規定する (型: SV, SVO, SVOO)
 
 - [ ] PS1159
 
@@ -1293,7 +1293,7 @@
 
 - [ ] Sentence: Several pieces of timber are propping up the roof of the old barracks.(日译: 何本かの材木がその古い兵舎の屋根を支えている。)
 
-- [ ] timber [tímbər] [名]: 材木、木材、森林
+- [x] timber [tímbər] [名]: 材木、木材、森林
 - [ ] prop [prɑ́p] [他 / 名]: 【他】...を支える、...を支持する、...をもたせかける 【名】支え、支持者 (型: SVO)
 - [ ] barrack [bǽrək] [名]: （通常 barracks で）兵舎、バラック
 
@@ -1317,37 +1317,37 @@
 
 - [ ] unsure [ʌnʃúər] [形]: 確信がない、自信がない、不確かな（叙述用法）
 - [ ] intentional [inténʃənl] [形]: 故意の、意図的な、意識的な
-- [ ] refrain [rifréin] [自 / 名]: 【自】差し控える、やめる、こらえる、我慢する 【名】（詩や歌の）リフレイン、折り返し、反復句 (型: SV)
+- [x] refrain [rifréin] [自 / 名]: 【自】差し控える、やめる、こらえる、我慢する 【名】（詩や歌の）リフレイン、折り返し、反復句 (型: SV)
 
 - [ ] PS1164
 
 - [ ] Sentence: Manufacturers want to reinforce the feedback loop between their development teams and customers.(日译: メーカーは開発チームと顧客の間のフィードバック・ループを強化したいと望んでいる。)
 
 - [ ] reinforce [riːinfɔ́ːrs] [他]: （理論・意見など）を強化する、...をより強固にする、（建物など）を補強する、（軍隊など）を増強する (型: SVO)
-- [ ] loop [lúːp] [名 / 他]: 【名】（プログラム処理での）ループ、輪、環状のもの 【他】...に輪を付ける
+- [x] loop [lúːp] [名 / 他]: 【名】（プログラム処理での）ループ、輪、環状のもの 【他】...に輪を付ける
 
 - [ ] PS1165
 
 - [ ] Sentence: We rejoiced in our riches and our rosy future.(日译: 私たちは私たちの富と明るい未来に喜びを感じた。)
 
 - [ ] rejoice [ridʒɔ́is] [自 / 他]: 【自】喜ぶ、うれしがる 【他】...を喜ばせる (型: SV, SVO)
-- [ ] riches [rítʃiz] [名]: 富、財宝、豊かさ（複数扱い）
+- [x] riches [rítʃiz] [名]: 富、財宝、豊かさ（複数扱い）
 - [ ] rosy [róuzi] [形]: バラのような、健康そうな、楽観的な
 
 - [ ] PS1166
 
 - [ ] Sentence: They renovated the old arcade into a shopping plaza suiting the town.(日译: 彼らは古い商店街を町に合ったショッピングセンターに改装しました。)
 
-- [ ] renovate [rénəvèit] [他]: ...を修理する、...を復元する、...を改装する (型: SVO)
+- [x] renovate [rénəvèit] [他]: ...を修理する、...を復元する、...を改装する (型: SVO)
 - [ ] arcade [ɑːrkéid] [名 / 他]: 【名】アーケード、屋根つき街路［商店街］、ゲームセンター 【他】...にアーケードをつける
-- [ ] plaza [plɑ́ːzə] [名]: ショッピングセンター、広場、サービスエリア
+- [x] plaza [plɑ́ːzə] [名]: ショッピングセンター、広場、サービスエリア
 
 - [ ] PS1167
 
 - [ ] Sentence: The company has reorganized its subsidiaries into three divisions.(日译: その会社は子会社を3つの部門に再編成した。)
 
-- [ ] reorganize [riːɔ́ːrɡənàiz] [他 / 自]: 【他】...を再編成する、...を再建する、...を立て直す 【自】再編成される (型: SV, SVO)
-- [ ] subsidiary [səbsídièri] [名 / 形]: 【名】子会社 【形】従属する、補助の、助成金の
+- [x] reorganize [riːɔ́ːrɡənàiz] [他 / 自]: 【他】...を再編成する、...を再建する、...を立て直す 【自】再編成される (型: SV, SVO)
+- [x] subsidiary [səbsídièri] [名 / 形]: 【名】子会社 【形】従属する、補助の、助成金の
 
 - [ ] PS1168
 
@@ -1361,14 +1361,14 @@
 
 - [ ] Sentence: The novel was made into a film five years ago, and thereafter its publishers have reprinted it several times.(日译: この小説は5年前に映画化され、それ以来出版社はそれを何度も増刷している。)
 
-- [ ] thereafter [ðèərǽftər] [副]: それ以来
-- [ ] reprint [riːprínt] [他 / 名]: 【他】（本など）を増刷する 【名】増刷、リプリント（版） (型: SVO)
+- [x] thereafter [ðèərǽftər] [副]: それ以来
+- [x] reprint [riːprínt] [他 / 名]: 【他】（本など）を増刷する 【名】増刷、リプリント（版） (型: SVO)
 
 - [ ] PS1170
 
 - [ ] Sentence: The long wall over there safeguarded the city against aggression until the end of the 18th century.(日译: あそこの長い壁は18世紀の終わりまで町を侵略から守っていた。)
 
-- [ ] safeguard [séifɡɑ̀ːrd] [他 / 名]: 【他】...を守る、...を保護する 【名】予防手段［措置］、（契約書などの）保護規定 (型: SVO)
+- [x] safeguard [séifɡɑ̀ːrd] [他 / 名]: 【他】...を守る、...を保護する 【名】予防手段［措置］、（契約書などの）保護規定 (型: SVO)
 - [ ] aggression [əɡréʃən] [名]: 侵略、攻撃
 
 - [ ] PS1171
