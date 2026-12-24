@@ -15,7 +15,10 @@
               "state": {
                 "file": "Toeic/Studyapp/bocoo/究極の英単語Vol3/究極の英単語Vol_3_中級の3000語_Level7/index.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "index"

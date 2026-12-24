@@ -1377,7 +1377,7 @@
 
 - [ ] skim [skím] [他 / 自]: 【他】...をざっと読む［目を通す］、（液体のあく・上澄みなど）をすくい取る、（水面など）をすれすれに飛ぶ、（クレジットカードの情報を）不正にコピーする 【自】（水面などを）かすめて飛ぶ、ざっと読む (型: SV, SVO)
 - [ ] editorial [èdətɔ́ːriəl] [名 / 形]: 【名】社説、論説 【形】編集の（限定用法が多い）
-- [ ] diplomacy [diplóuməsi] [名]: 外交、外交的手腕
+- [x] diplomacy [diplóuməsi] [名]: 外交、外交的手腕
 
 - [ ] PS1172
 
@@ -1414,7 +1414,7 @@
 
 - [ ] Sentence: She sweetened the chestnuts by boiling them with a scoop of honey.(日译: 彼女はひとすくいのはちみつで煮詰めてそのクリを甘くした。)
 
-- [ ] sweeten [swíːtn] [他 / 自]: 【他】（味付けなど）を甘くする、（気分など）を和らげる 【自】甘くなる (型: SV, SVO)
+- [x] sweeten [swíːtn] [他 / 自]: 【他】（味付けなど）を甘くする、（気分など）を和らげる 【自】甘くなる (型: SV, SVO)
 - [ ] chestnut [tʃésnʌt] [名]: クリ、クリの木
 - [ ] scoop [skúːp] [名 / 他]: 【名】ひとすくいの量、ひしゃく、特ダネ、スクープ 【他】...をすくう、...をえぐる、（報道他社）を（特ダネで）出し抜く
 
@@ -1429,7 +1429,7 @@
 
 - [ ] Sentence: She lost her tolerance of the manager’s unreasonable ways when he trampled on her sincerity.(日译: 経営者が彼女の誠意を踏みにじるに及んで、彼女は彼の理不尽なやり方にこらえきれなくなった。)
 
-- [ ] tolerance [tɑ́lərəns] [名]: 我慢、寛容、容認、（薬などに対する）耐性
+- [x] tolerance [tɑ́lərəns] [名]: 我慢、寛容、容認、（薬などに対する）耐性
 - [ ] trample [trǽmpl] [自 / 他]: 【自】踏みにじる、踏みつける、ドシンドシンと歩く 【他】...を踏みにじる、...を踏みつける (型: SV, SVO)
 
 - [ ] PS1179
