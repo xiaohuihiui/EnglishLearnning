@@ -1472,7 +1472,7 @@
 - [ ] Sentence: She has never beheld such a frightful and pathetic occurrence.(日译: 彼女はこれほど恐ろしく痛ましい出来事を見たことはない。)
 
 - [ ] behold [bihóuld] [他]: （しばしば命令形で）...を見る、...を注視する、...を見守る (型: SVO)
-- [ ] frightful [fráitfəl] [形]: 恐ろしい、ものすごい
+- [x] frightful [fráitfəl] [形]: 恐ろしい、ものすごい
 - [ ] pathetic [pəθétik] [形]: 痛ましい、哀れな、感動的な、救いようのない、ひどい
 - [ ] occurrence [əkə́ːrəns] [名]: 出来事、事件、（事件などの）発生
 
@@ -1480,9 +1480,9 @@
 
 - [ ] Sentence: She categorized the knowledgeable professor’s books by genre.(日译: 彼女はその博学な教授の本をジャンルで分類した。)
 
-- [ ] categorize [kǽtəɡəràiz] [他]: ...を分類する (型: SVO)
-- [ ] knowledgeable [nɑ́lidʒəbl] [形]: 博識な、精通している、理解力のある
-- [ ] genre [ʒɑ́ːnrə] [名]: ジャンル、類型、分野
+- [x] categorize [kǽtəɡəràiz] [他]: ...を分類する (型: SVO)
+- [x] knowledgeable [nɑ́lidʒəbl] [形]: 博識な、精通している、理解力のある
+- [x] genre [ʒɑ́ːnrə] [名]: ジャンル、類型、分野
 
 - [ ] PS1185
 
@@ -1504,7 +1504,7 @@
 
 - [ ] Sentence: The magnificent and picturesque panorama from the mountaintop dazzled us.(日译: 山頂からの壮大で絵のように美しいパノラマは私たちを感嘆させた。)
 
-- [ ] picturesque [pìktʃərésk] [形]: 絵のように美しい
+- [x] picturesque [pìktʃərésk] [形]: 絵のように美しい
 - [ ] panorama [pæ̀nərǽmə] [名]: パノラマ、全景、回転画
 - [ ] dazzle [dǽzl] [他 / 自]: 【他】...を感嘆させる、（強烈な光などが）...の目をくらませる 【自】（光に）目がくらむ (型: SV, SVO)
 
@@ -1514,13 +1514,13 @@
 
 - [ ] deem [díːm] [他]: （deem that ... で）...だと考える、（deem ... [to be] ~ で）...を~だと考える (型: SVO, SVOC)
 - [ ] alteration [ɔ̀ːltəréiʃən] [名]: 変更、改変、修正、寸法直し
-- [ ] pipeline [páiplàin] [名]: パイプライン、輸送管路
+- [x] pipeline [páiplàin] [名]: パイプライン、輸送管路
 
 - [ ] PS1189
 
 - [ ] Sentence: Can you differentiate between the consonants [l] and [r] in English?(日译: 英語の子音の[l]と[r]の違いをあなたは区別できますか？)
 
-- [ ] differentiate [dìfərénʃièit] [自 / 他]: 【自】（正確に）区別［差別］する 【他】...を（正確に）区別［識別］する (型: SV, SVO)
+- [x] differentiate [dìfərénʃièit] [自 / 他]: 【自】（正確に）区別［差別］する 【他】...を（正確に）区別［識別］する (型: SV, SVO)
 - [ ] consonant [kɑ́nѕənənt] [名 / 形]: 【名】子音、子音字 【形】一致する、調和する、協和音の
 
 - [ ] PS1190
@@ -1528,7 +1528,7 @@
 - [ ] Sentence: Her playful puppy distracted her, so she couldn’t concentrate on her work.(日译: じゃれる子犬に気が散って、彼女は仕事に集中できなかった。)
 
 - [ ] playful [pléifəl] [形]: 遊び戯れる、はしゃぐ、陽気な、こっけいな
-- [ ] distract [distrǽkt] [他]: （気持ち・注意など）を散らす、...をそらす、...を紛らす、...を取り乱させる (型: SVO)
+- [x] distract [distrǽkt] [他]: （気持ち・注意など）を散らす、...をそらす、...を紛らす、...を取り乱させる (型: SVO)
 
 - [ ] PS1191
 
@@ -1552,7 +1552,7 @@
 
 - [ ] rash [rǽʃ] [名 / 形]: 【名】発疹、吹き出物 【形】軽率な、向こう見ずな、無分別な
 - [ ] itch [ítʃ] [自 / 他 / 名]: 【自】かゆい、欲しくてたまらない 【他】...をイライラさせる 【名】かゆみ、かゆいこと (型: SV, SVO)
-- [ ] lotion [lóuʃən] [名]: ローション、化粧水、（皮膚病治療用の）水薬
+- [x] lotion [lóuʃən] [名]: ローション、化粧水、（皮膚病治療用の）水薬
 
 - [ ] PS1195
 
