@@ -1598,7 +1598,7 @@
 
 - [ ] Sentence: The navigator repented his thoughtless conduct.(日译: 航海士は自分の軽率な行動を悔やんだ。)
 
-- [ ] navigator [nǽvəɡèitər] [名]: 航海士、操縦者、ナビゲーター
+- [x] navigator [nǽvəɡèitər] [名]: 航海士、操縦者、ナビゲーター
 - [ ] repent [ripént] [他 / 自]: 【他】...を悔やむ 【自】悔い改める、悔やむ、後悔する (型: SV, SVO)
 - [ ] thoughtless [θɔ́ːtləs] [形]: 軽率な、不注意な、思いやりのない、不親切な
 
@@ -1606,7 +1606,7 @@
 
 - [ ] Sentence: He had to rethink his vocation as a clergyman.(日译: 彼は牧師の職業を再考しなければならなかった。)
 
-- [ ] rethink [riːθíŋk] [他 / 自 / 名]: 【他】...を再考する、...を再検討する 【自】再考する、再検討する 【名】再考、再検討 [ríːθiŋk] (型: SV, SVO)
+- [x] rethink [riːθíŋk] [他 / 自 / 名]: 【他】...を再考する、...を再検討する 【自】再考する、再検討する 【名】再考、再検討 [ríːθiŋk] (型: SV, SVO)
 - [ ] vocation [voukéiʃən] [名]: （適した）職業、天職
 - [ ] clergyman [klə́ːrdʒimən] [名]: 聖職者、牧師
 
@@ -1616,15 +1616,15 @@
 
 - [ ] steward [stjúːərd] [名]: 客室乗務員、執事、給仕長
 - [ ] stiffen [stífən] [自 / 他]: 【自】（体・態度などが）こわばる、硬直［硬化］する、（筋肉が）こる 【他】（体・態度など）をこわばらせる、...を硬くさせる、...を硬直［硬化］させる、...を強める (型: SV, SVO)
-- [ ] fright [fráit] [名]: （突然の）恐怖、ぞっとさせるような人［もの］
+- [x] fright [fráit] [名]: （突然の）恐怖、ぞっとさせるような人［もの］
 - [ ] gunshot [ɡʌ́nʃɑ̀t] [名 / 形]: 【名】銃声、発砲音、発砲、砲撃、射程 【形】（傷などが）弾丸による
 
 - [ ] PS1204
 
 - [ ] Sentence: The banker verified the contract for constructing the expressway.(日译: その銀行家は高速道路建設の契約書を確認した。)
 
-- [ ] banker [bǽŋkər] [名]: 銀行家、（賭けの）胴元
-- [ ] verify [vérafài] [他]: ...を確かめる、...を実証する、...を照合する (型: SVO)
+- [x] banker [bǽŋkər] [名]: 銀行家、（賭けの）胴元
+- [x] verify [vérafài] [他]: ...を確かめる、...を実証する、...を照合する (型: SVO)
 - [ ] expressway [ikspréswèi] [名]: （主に米）高速道路
 
 - [ ] PS1205
